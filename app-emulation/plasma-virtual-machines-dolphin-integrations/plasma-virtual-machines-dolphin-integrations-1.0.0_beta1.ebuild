@@ -14,15 +14,12 @@ MY_P="plasma-virtual-machines-${PV/_/-}"
 DESCRIPTION="Virtual machines in the menus and properties of Dolphin"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
 # The same source as the application.
-SRC_URI="${MY_P}.tar.gz"
+SRC_URI="https://github.com/nvaert1986/plasma-virtual-machines/releases/download/v${PV/_/-}/${MY_P}.tar.gz"
 S="${WORKDIR}/${MY_P}"
 
 LICENSE="GPL-2+"
 SLOT="0"
 KEYWORDS="~amd64"
-
-# The repository is private, so Portage cannot download from it.
-RESTRICT="fetch"
 
 # From the direct DT_NEEDED entries of the plugins. They are plugins of KIO, so Dolphin is not needed to
 # build them.
@@ -37,12 +34,6 @@ DEPEND="
 RDEPEND="${DEPEND}
 	~app-emulation/plasma-virtual-machines-${PV}
 "
-
-pkg_nofetch() {
-	einfo "The source is in a private repository. In a copy of it, run"
-	einfo "    make dist VERSION=${PV/_/-}"
-	einfo "and put build/dist/${MY_P}.tar.gz in your DISTDIR."
-}
 
 src_configure() {
 	local mycmakeargs=(

@@ -54,9 +54,6 @@ CONF
 emerge -av app-emulation/plasma-virtual-machines app-emulation/plasma-virtual-machines-dolphin-integrations
 ```
 
-The source has no public download yet, so the ebuilds have `RESTRICT="fetch"`. Take `plasma-virtual-machines-1.0.0-beta1.tar.gz` from
-the [release](https://github.com/nvaert1986/plasma-virtual-machines/releases) and put it in your `DISTDIR` first.
-
 Then add your user to the group `kvm` with `gpasswd -a <user> kvm`, log in again, and run `plasma-vm doctor`. It says what is
 still missing.
 

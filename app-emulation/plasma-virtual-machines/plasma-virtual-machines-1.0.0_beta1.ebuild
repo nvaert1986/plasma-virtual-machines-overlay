@@ -13,16 +13,13 @@ DESCRIPTION="Virtual machines for one computer, directly on QEMU and KVM"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
 # The project writes a beta as 1.0.0-beta1.
 MY_P="${PN}-${PV/_/-}"
-SRC_URI="${MY_P}.tar.gz"
+SRC_URI="https://github.com/nvaert1986/plasma-virtual-machines/releases/download/v${PV/_/-}/${MY_P}.tar.gz"
 S="${WORKDIR}/${MY_P}"
 
 LICENSE="GPL-2+ CC0-1.0"
 SLOT="0"
 KEYWORDS="~amd64"
 IUSE="+osinfo"
-
-# The repository is private, so Portage cannot download from it.
-RESTRICT="fetch"
 
 # From the direct DT_NEEDED entries of the installed programs. libudev follows USB devices, PipeWire
 # mutes a virtual machine (QEMU itself plays the sound), Wayland takes the keyboard and the mouse, and
@@ -74,12 +71,6 @@ BDEPEND="
 	sys-devel/gettext
 	virtual/pkgconfig
 "
-
-pkg_nofetch() {
-	einfo "The source is in a private repository. In a copy of it, run"
-	einfo "    make dist VERSION=${PV/_/-}"
-	einfo "and put build/dist/${MY_P}.tar.gz in your DISTDIR."
-}
 
 src_configure() {
 	local mycmakeargs=(

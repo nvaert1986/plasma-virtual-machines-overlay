@@ -9,12 +9,13 @@ KFMIN=6.11.0
 QTMIN=6.8.0
 inherit ecm xdg
 
-MY_PN="plasma-virtual-machines"
+# The project writes a beta as 1.0.0-beta1.
+MY_P="plasma-virtual-machines-${PV/_/-}"
 DESCRIPTION="Virtual machines in the menus and properties of Dolphin"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
 # The same source as the application.
-SRC_URI="${MY_PN}-${PV}.tar.gz"
-S="${WORKDIR}/${MY_PN}-${PV}"
+SRC_URI="${MY_P}.tar.gz"
+S="${WORKDIR}/${MY_P}"
 
 LICENSE="GPL-2+"
 SLOT="0"
@@ -39,8 +40,8 @@ RDEPEND="${DEPEND}
 
 pkg_nofetch() {
 	einfo "The source is in a private repository. In a copy of it, run"
-	einfo "    make dist VERSION=${PV}"
-	einfo "and put build/dist/${MY_PN}-${PV}.tar.gz in your DISTDIR."
+	einfo "    make dist VERSION=${PV/_/-}"
+	einfo "and put build/dist/${MY_P}.tar.gz in your DISTDIR."
 }
 
 src_configure() {

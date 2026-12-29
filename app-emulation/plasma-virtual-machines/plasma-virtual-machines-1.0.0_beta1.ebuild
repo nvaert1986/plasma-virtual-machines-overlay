@@ -11,7 +11,10 @@ inherit ecm optfeature xdg
 
 DESCRIPTION="Virtual machines for one computer, directly on QEMU and KVM"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
-SRC_URI="${P}.tar.gz"
+# The project writes a beta as 1.0.0-beta1.
+MY_P="${PN}-${PV/_/-}"
+SRC_URI="${MY_P}.tar.gz"
+S="${WORKDIR}/${MY_P}"
 
 LICENSE="GPL-2+ CC0-1.0"
 SLOT="0"
@@ -74,8 +77,8 @@ BDEPEND="
 
 pkg_nofetch() {
 	einfo "The source is in a private repository. In a copy of it, run"
-	einfo "    make dist VERSION=${PV}"
-	einfo "and put build/dist/${P}.tar.gz in your DISTDIR."
+	einfo "    make dist VERSION=${PV/_/-}"
+	einfo "and put build/dist/${MY_P}.tar.gz in your DISTDIR."
 }
 
 src_configure() {

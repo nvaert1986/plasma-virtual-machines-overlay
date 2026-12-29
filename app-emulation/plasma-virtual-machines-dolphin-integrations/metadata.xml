@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>25772781+nvaert1986@users.noreply.github.com</email>
+		<name>nvaert1986</name>
+	</maintainer>
+	<longdescription lang="en">
+		Plugins for Dolphin and other programs that use KIO. They add a menu to insert ISO files, attach disk
+		images, share folders and send files to virtual machines of plasma-virtual-machines, a page with the
+		properties of a disk image, and a mark on images that belong to a virtual machine.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">nvaert1986/plasma-virtual-machines</remote-id>
+	</upstream>
+</pkgmetadata>

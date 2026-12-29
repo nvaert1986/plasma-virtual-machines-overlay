@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>25772781+nvaert1986@users.noreply.github.com</email>
+		<name>nvaert1986</name>
+	</maintainer>
+	<longdescription lang="en">
+		A virtual machine manager for a single laptop or desktop with KDE Plasma. It starts QEMU itself, as
+		your own user in units of systemd, without libvirt or a service that always runs. It has a window and
+		a command line tool, plasma-vm.
+	</longdescription>
+	<use>
+		<flag name="osinfo">Use <pkg>sys-libs/libosinfo</pkg> for the list of operating systems, and to see which one an ISO file installs</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">nvaert1986/plasma-virtual-machines</remote-id>
+	</upstream>
+</pkgmetadata>

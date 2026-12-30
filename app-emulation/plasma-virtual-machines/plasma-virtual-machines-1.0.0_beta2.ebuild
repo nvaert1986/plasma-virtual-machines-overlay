@@ -5,13 +5,13 @@ EAPI=8
 
 # The tests need a user session of systemd and a QEMU that may run; they are for the source tree.
 ECM_TEST="false"
-KFMIN=6.11.0
+KFMIN=6.13.0
 QTMIN=6.8.0
 inherit ecm optfeature xdg
 
 DESCRIPTION="Virtual machines for one computer, directly on QEMU and KVM"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
-# The project writes a beta as 1.0.0-beta1.
+# The project writes a beta as 1.0.0-beta2.
 MY_P="${PN}-${PV/_/-}"
 SRC_URI="https://github.com/nvaert1986/plasma-virtual-machines/releases/download/v${PV/_/-}/${MY_P}.tar.gz"
 S="${WORKDIR}/${MY_P}"

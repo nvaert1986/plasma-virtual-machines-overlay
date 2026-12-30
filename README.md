@@ -16,10 +16,10 @@ plasma-virtual-machines-overlay/
 ├── profiles/{repo_name,categories}
 └── app-emulation/
     ├── plasma-virtual-machines/
-    │   ├── plasma-virtual-machines-1.0.0_beta1.ebuild
+    │   ├── plasma-virtual-machines-1.0.0_beta2.ebuild
     │   └── metadata.xml · Manifest
     └── plasma-virtual-machines-dolphin-integrations/
-        ├── plasma-virtual-machines-dolphin-integrations-1.0.0_beta1.ebuild
+        ├── plasma-virtual-machines-dolphin-integrations-1.0.0_beta2.ebuild
         └── metadata.xml · Manifest
 ```
 

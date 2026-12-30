@@ -5,11 +5,11 @@ EAPI=8
 
 # The tests belong to the source tree, and test the application too.
 ECM_TEST="false"
-KFMIN=6.11.0
+KFMIN=6.13.0
 QTMIN=6.8.0
 inherit ecm xdg
 
-# The project writes a beta as 1.0.0-beta1.
+# The project writes a beta as 1.0.0-beta2.
 MY_P="plasma-virtual-machines-${PV/_/-}"
 DESCRIPTION="Virtual machines in the menus and properties of Dolphin"
 HOMEPAGE="https://github.com/nvaert1986/plasma-virtual-machines"
